@@ -21,6 +21,8 @@ export function ProductImage({
       alt={alt}
       fill
       priority={priority}
+      loading={priority ? "eager" : "lazy"}
+      fetchPriority={priority ? "high" : "auto"}
       sizes={sizes}
       className={className}
     />

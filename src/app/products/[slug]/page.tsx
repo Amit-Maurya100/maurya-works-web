@@ -50,6 +50,7 @@ export default async function ProductDetailPage({ params }: Props) {
               alt={product.imageAlt}
               className="object-cover"
               sizes="(max-width: 1024px) 100vw, 50vw"
+              priority
             />
           </div>
 

@@ -2,8 +2,10 @@ export const company = {
   name: "Maurya Textile Engg. Works",
   tagline: "Manufacturer of Textile and Food Processing Machinery",
   motto: "Engineering Excellence. Trusted Performance.",
-  phone: "+91 9213286629",
-  phoneHref: "tel:+919213286629",
+  phones: [
+    { display: "+91 9213286629", href: "tel:+919213286629" },
+    { display: "+91 9650686592", href: "tel:+91965686592" },
+  ],
   email: "info@mauryaworks.com",
   emailHref: "mailto:info@mauryaworks.com",
   address: {
@@ -32,6 +34,10 @@ export function getSameAsLinks(): string[] {
   );
 }
 
+export function formatPhonesForMessage(): string {
+  return company.phones.map((phone) => phone.display).join(" or ");
+}
+
 export const products = [
   {
     slug: "jigger",
@@ -39,7 +45,7 @@ export const products = [
     description: "High performance fabric dyeing machines.",
     longDescription:
       "Our jigger machines deliver consistent dyeing results with robust construction, precise tension control, and energy-efficient operation for textile processing units of all sizes.",
-    image: "/images/products/jigger.jpg",
+    image: "/product/jigger.jpg",
     imageAlt: "Jigger fabric dyeing machine in textile factory",
   },
   {
@@ -48,7 +54,7 @@ export const products = [
     description: "Precision calender machines for superior finishing.",
     longDescription:
       "Engineered for smooth fabric finishing, our calender machines offer uniform pressure, temperature control, and long-lasting roller performance for premium textile output.",
-    image: "/images/products/calender.jpg",
+    image: "/product/calender.jpg",
     imageAlt: "Calender machine with steel rollers for fabric finishing",
   },
   {
@@ -57,7 +63,7 @@ export const products = [
     description: "Hydro extraction machines for efficient dewatering.",
     longDescription:
       "High-speed hydro extractors designed to remove excess moisture quickly and uniformly, reducing drying time and improving overall production efficiency.",
-    image: "/images/products/hydro.jpg",
+    image: "/product/hydro.jpg",
     imageAlt: "Hydro extraction machine for textile dewatering",
   },
   {
@@ -66,7 +72,7 @@ export const products = [
     description: "Reliable winch machines for smooth fabric handling.",
     longDescription:
       "Built for dependable fabric movement through dyeing and processing lines, our winch machines ensure gentle handling and consistent batch quality.",
-    image: "/images/products/winch.jpg",
+    image: "/product/winch.jpg",
     imageAlt: "Textile winch machine with steel drum",
   },
   {
@@ -77,7 +83,7 @@ export const products = [
       "Efficient drying solutions for oil & food products with consistent quality.",
     longDescription:
       "Specialized oil drying and food processing lines engineered for uniform heat distribution, hygiene compliance, and reliable throughput in food manufacturing environments.",
-    image: "/images/products/oil-drying.jpg",
+    image: "/product/oil-drying.jpg",
     imageAlt: "Stainless steel tilting kettle for food and oil processing",
   },
   {
@@ -87,7 +93,7 @@ export const products = [
       "Expert repair, servicing & maintenance for all textile machinery.",
     longDescription:
       "Comprehensive repair, preventive maintenance, and on-site support for jiggers, calenders, hydro extractors, winches, and allied textile equipment.",
-    image: "/images/products/repair-service.jpg",
+    image: "/product/repair-service.jpg",
     imageAlt: "Industrial machinery repair and service",
   },
 ] as const;

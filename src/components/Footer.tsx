@@ -45,6 +45,7 @@ export function Footer() {
               fill
               className="object-cover"
               sizes="40px"
+              unoptimized
             />
           </span>
           <div>

@@ -22,7 +22,7 @@ export function ProductGrid({
         <div className="mx-auto mb-10 h-1 w-16 bg-brand-green" />
 
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {items.map((product) => (
+          {items.map((product, index) => (
             <article
               key={product.slug}
               className="group flex flex-col overflow-hidden rounded-lg border border-slate-200 bg-white shadow-sm transition hover:shadow-md"
@@ -32,6 +32,7 @@ export function ProductGrid({
                   src={product.image}
                   alt={product.imageAlt}
                   className="object-cover transition duration-300 group-hover:scale-105"
+                  priority={!showAll && index === 0}
                 />
               </div>
               <div className="flex flex-1 flex-col p-5">

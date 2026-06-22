@@ -2,7 +2,7 @@
 
 import { getDb } from "@/lib/db";
 import { quoteRequests, QUOTE_STATUS_NEW } from "@/lib/db/schema";
-import { quoteInterests, company } from "@/lib/data";
+import { quoteInterests, formatPhonesForMessage } from "@/lib/data";
 import { getClientIp } from "@/lib/ip";
 import { isValidPhone } from "@/lib/phone";
 import { and, eq, or } from "drizzle-orm";
@@ -16,7 +16,7 @@ export type QuoteFormState = {
   errors?: Record<string, string[]>;
 };
 
-const duplicateMessage = `Your request is already present. We will call you shortly, or you can directly connect to ${company.phone}.`;
+const duplicateMessage = `Your request is already present. We will call you shortly, or you can directly connect to ${formatPhonesForMessage()}.`;
 
 export async function submitQuoteRequest(
   _prevState: QuoteFormState,

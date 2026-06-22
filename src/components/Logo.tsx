@@ -22,6 +22,7 @@ export function Logo({ size = 48, showText = true, className = "" }: LogoProps) 
           className="object-cover"
           sizes={`${size}px`}
           priority
+          unoptimized
         />
       </span>
       {showText && (

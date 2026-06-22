@@ -2,7 +2,9 @@ import { ProductImage } from "@/components/ProductImage";
 import { products } from "@/lib/data";
 
 export function Gallery() {
-  const featured = products.filter((p) => p.slug !== "repair-service").slice(0, 4);
+  const featured = products
+    .filter((p) => p.slug !== "repair-service" && p.slug !== "jigger")
+    .slice(0, 4);
 
   return (
     <section className="bg-slate-100 py-12 sm:py-16">

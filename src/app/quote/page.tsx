@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Mail, MapPin, Phone } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
+import { PhoneLinks } from "@/components/PhoneLinks";
 import { QuoteForm } from "@/components/QuoteForm";
 import { company } from "@/lib/data";
 import { buildMetadata } from "@/lib/seo";
@@ -52,12 +53,7 @@ export default function QuotePage() {
                 <Phone className="mt-0.5 h-5 w-5 shrink-0 text-brand-navy" />
                 <div>
                   <p className="text-sm font-semibold text-brand-navy">Phone</p>
-                  <a
-                    href={company.phoneHref}
-                    className="text-sm text-slate-600 hover:text-brand-navy"
-                  >
-                    {company.phone}
-                  </a>
+                  <PhoneLinks />
                 </div>
               </div>
 

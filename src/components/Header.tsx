@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { Mail, Phone } from "lucide-react";
+import { Mail } from "lucide-react";
 import { Logo } from "@/components/Logo";
 import { MobileNav } from "@/components/MobileNav";
+import { PhoneLinks } from "@/components/PhoneLinks";
 import { company } from "@/lib/data";
 
 const navLinks = [
@@ -17,13 +18,7 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur">
       <div className="border-b border-slate-100 bg-brand-navy text-white">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-4 gap-y-1 px-4 py-2 text-xs sm:justify-end sm:gap-x-6 sm:px-6 sm:text-sm">
-          <a
-            href={company.phoneHref}
-            className="flex items-center gap-1.5 transition hover:text-brand-green"
-          >
-            <Phone className="h-3.5 w-3.5 shrink-0" />
-            {company.phone}
-          </a>
+          <PhoneLinks layout="inline" showIcon linkClassName="transition hover:text-brand-green" />
           <a
             href={company.emailHref}
             className="flex items-center gap-1.5 transition hover:text-brand-green"

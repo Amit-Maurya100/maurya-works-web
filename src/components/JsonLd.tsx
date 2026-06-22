@@ -11,7 +11,7 @@ export function JsonLd() {
     name: company.name,
     description: company.tagline,
     url: siteUrl,
-    telephone: company.phone,
+    telephone: company.phones.map((phone) => phone.display),
     email: company.email,
     image: `${siteUrl}/images/og-image.jpg`,
     address: {
