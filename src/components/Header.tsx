@@ -32,7 +32,10 @@ export function Header() {
       <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3 sm:px-6">
         <MobileNav links={navLinks} />
 
-        <Logo className="min-w-0 flex-1 justify-center md:justify-start" />
+        <Logo
+          iconClassName="h-14 w-14 sm:h-16 sm:w-16"
+          className="min-w-0 flex-1 justify-center md:justify-start"
+        />
 
         <nav className="hidden items-center gap-6 md:flex">
           {navLinks.map((link) => (

@@ -4,10 +4,14 @@ export const company = {
   motto: "Engineering Excellence. Trusted Performance.",
   phones: [
     { display: "+91 9213286629", href: "tel:+919213286629" },
-    { display: "+91 9650686592", href: "tel:+91965686592" },
+    { display: "+91 8796564228", href: "tel:+918796564228" },
   ],
   email: "info@mauryaworks.com",
   emailHref: "mailto:info@mauryaworks.com",
+  whatsapp: {
+    display: "+91 8796564228",
+    href: "https://wa.me/918796564228",
+  },
   address: {
     line1: "C-53 Sector-8 Noida, Uttar Pradesh",
     line2: "Pin Code: 201301",
